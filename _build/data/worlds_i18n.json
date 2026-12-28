@@ -1,0 +1,498 @@
+{
+ "en": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Rome",
+   "timer": "N moves until the bells ring",
+   "end": "The bells are ringing!",
+   "endText": "Evening fell over Rome. Want a little more time?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "N moves until the blossoms fall",
+   "end": "The blossoms have fallen!",
+   "endText": "Night fell over the garden. Want a little more time?"
+  },
+  "rio": {
+   "name": "Rio Carnival",
+   "timer": "N moves until the parade",
+   "end": "The parade has started!",
+   "endText": "The carnival left without you. Want a little more time?"
+  },
+  "paris": {
+   "name": "Paris",
+   "timer": "N moves until the last metro",
+   "end": "The last metro is gone!",
+   "endText": "Night fell over the Seine. Want a little more time?"
+  },
+  "bavaria": {
+   "name": "Bavaria",
+   "timer": "N moves until the cuckoo calls",
+   "end": "Cuckoo! Time is up!",
+   "endText": "The castle gates have closed. Want a little more time?"
+  }
+ },
+ "tr": {
+  "dracula": {
+   "name": "Drakula şatosu",
+   "timer": "Gün doğumuna N hamle",
+   "end": "Güneş doğdu!",
+   "endText": "Drakula tabutuna kaçmak zorunda kaldı. Biraz daha zaman ister misin?"
+  },
+  "winter": {
+   "name": "Yılbaşı köyü",
+   "timer": "Gece yarısına N hamle",
+   "end": "Saat 12 oldu!",
+   "endText": "Hediyeler yetişmedi. Biraz daha zaman ister misin?"
+  },
+  "istanbul": {
+   "name": "İstanbul",
+   "timer": "Son vapura N hamle",
+   "end": "Son vapur kalktı!",
+   "endText": "Boğaz'a gece çöktü. Biraz daha zaman ister misin?"
+  },
+  "andalusia": {
+   "name": "Endülüs sarayı",
+   "timer": "Gün batmadan N hamle",
+   "end": "Güneş battı!",
+   "endText": "Saray karanlığa gömüldü. Biraz daha zaman ister misin?"
+  },
+  "space": {
+   "name": "Uzay istasyonu",
+   "timer": "N hamlelik oksijen",
+   "end": "Oksijen bitti!",
+   "endText": "Ekip istasyona dönmek zorunda kaldı. Biraz daha zaman ister misin?"
+  },
+  "rome": {
+   "name": "Roma",
+   "timer": "Çanlar çalmadan N hamle",
+   "end": "Çanlar çalıyor!",
+   "endText": "Roma'ya akşam indi. Biraz daha zaman ister misin?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "Çiçekler dökülmeden N hamle",
+   "end": "Çiçekler döküldü!",
+   "endText": "Bahçeye gece çöktü. Biraz daha zaman ister misin?"
+  },
+  "rio": {
+   "name": "Rio Karnavalı",
+   "timer": "Geçide N hamle",
+   "end": "Geçit başladı!",
+   "endText": "Karnaval sensiz yola çıktı. Biraz daha zaman ister misin?"
+  },
+  "paris": {
+   "name": "Paris",
+   "timer": "Son metroya N hamle",
+   "end": "Son metro kaçtı!",
+   "endText": "Seine'e gece çöktü. Biraz daha zaman ister misin?"
+  },
+  "bavaria": {
+   "name": "Bavyera",
+   "timer": "Guguk ötmeden N hamle",
+   "end": "Guguk! Süre doldu!",
+   "endText": "Şatonun kapıları kapandı. Biraz daha zaman ister misin?"
+  }
+ },
+ "es": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Roma",
+   "timer": "N movimientos hasta las campanas",
+   "end": "¡Suenan las campanas!",
+   "endText": "Cayó la tarde sobre Roma. ¿Quieres un poco más de tiempo?"
+  },
+  "kyoto": {
+   "name": "Kioto",
+   "timer": "N movimientos hasta que caigan las flores",
+   "end": "¡Cayeron las flores!",
+   "endText": "Cayó la noche sobre el jardín. ¿Quieres un poco más de tiempo?"
+  },
+  "rio": {
+   "name": "Carnaval de Río",
+   "timer": "N movimientos hasta el desfile",
+   "end": "¡Empezó el desfile!",
+   "endText": "El carnaval se fue sin ti. ¿Quieres un poco más de tiempo?"
+  },
+  "paris": {
+   "name": "París",
+   "timer": "N movimientos hasta el último metro",
+   "end": "¡Se fue el último metro!",
+   "endText": "Cayó la noche sobre el Sena. ¿Quieres un poco más de tiempo?"
+  },
+  "bavaria": {
+   "name": "Baviera",
+   "timer": "N movimientos hasta el cucú",
+   "end": "¡Cucú! ¡Se acabó el tiempo!",
+   "endText": "Se cerraron las puertas del castillo. ¿Quieres un poco más de tiempo?"
+  }
+ },
+ "pt": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Roma",
+   "timer": "N jogadas até os sinos",
+   "end": "Os sinos estão tocando!",
+   "endText": "A noite chegou em Roma. Quer um pouco mais de tempo?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "N jogadas até as flores caírem",
+   "end": "As flores caíram!",
+   "endText": "A noite caiu sobre o jardim. Quer um pouco mais de tempo?"
+  },
+  "rio": {
+   "name": "Carnaval do Rio",
+   "timer": "N jogadas até o desfile",
+   "end": "O desfile começou!",
+   "endText": "O carnaval saiu sem você. Quer um pouco mais de tempo?"
+  },
+  "paris": {
+   "name": "Paris",
+   "timer": "N jogadas até o último metrô",
+   "end": "O último metrô partiu!",
+   "endText": "A noite caiu sobre o Sena. Quer um pouco mais de tempo?"
+  },
+  "bavaria": {
+   "name": "Baviera",
+   "timer": "N jogadas até o cuco cantar",
+   "end": "Cuco! O tempo acabou!",
+   "endText": "Os portões do castelo fecharam. Quer um pouco mais de tempo?"
+  }
+ },
+ "de": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Rom",
+   "timer": "N Züge bis die Glocken läuten",
+   "end": "Die Glocken läuten!",
+   "endText": "Der Abend ist über Rom gekommen. Möchtest du etwas mehr Zeit?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "N Züge bis die Blüten fallen",
+   "end": "Die Blüten sind gefallen!",
+   "endText": "Die Nacht ist über den Garten gekommen. Möchtest du etwas mehr Zeit?"
+  },
+  "rio": {
+   "name": "Karneval in Rio",
+   "timer": "N Züge bis zur Parade",
+   "end": "Die Parade hat begonnen!",
+   "endText": "Der Karneval ist ohne dich losgezogen. Möchtest du etwas mehr Zeit?"
+  },
+  "paris": {
+   "name": "Paris",
+   "timer": "N Züge bis zur letzten Metro",
+   "end": "Die letzte Metro ist weg!",
+   "endText": "Die Nacht ist über die Seine gekommen. Möchtest du etwas mehr Zeit?"
+  },
+  "bavaria": {
+   "name": "Bayern",
+   "timer": "N Züge bis der Kuckuck ruft",
+   "end": "Kuckuck! Die Zeit ist um!",
+   "endText": "Die Schlosstore sind zu. Möchtest du etwas mehr Zeit?"
+  }
+ },
+ "fr": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Rome",
+   "timer": "N coups avant les cloches",
+   "end": "Les cloches sonnent !",
+   "endText": "Le soir est tombé sur Rome. Tu veux un peu plus de temps ?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "N coups avant la chute des fleurs",
+   "end": "Les fleurs sont tombées !",
+   "endText": "La nuit est tombée sur le jardin. Tu veux un peu plus de temps ?"
+  },
+  "rio": {
+   "name": "Carnaval de Rio",
+   "timer": "N coups avant le défilé",
+   "end": "Le défilé a commencé !",
+   "endText": "Le carnaval est parti sans toi. Tu veux un peu plus de temps ?"
+  },
+  "paris": {
+   "name": "Paris",
+   "timer": "N coups avant le dernier métro",
+   "end": "Le dernier métro est parti !",
+   "endText": "La nuit est tombée sur la Seine. Tu veux un peu plus de temps ?"
+  },
+  "bavaria": {
+   "name": "Bavière",
+   "timer": "N coups avant le coucou",
+   "end": "Coucou ! Le temps est écoulé !",
+   "endText": "Les portes du château sont fermées. Tu veux un peu plus de temps ?"
+  }
+ },
+ "it": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "Roma",
+   "timer": "N mosse alle campane",
+   "end": "Suonano le campane!",
+   "endText": "È scesa la sera su Roma. Vuoi un po' più di tempo?"
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "timer": "N mosse prima che cadano i fiori",
+   "end": "I fiori sono caduti!",
+   "endText": "È calata la notte sul giardino. Vuoi un po' più di tempo?"
+  },
+  "rio": {
+   "name": "Carnevale di Rio",
+   "timer": "N mosse alla sfilata",
+   "end": "La sfilata è iniziata!",
+   "endText": "Il carnevale è partito senza di te. Vuoi un po' più di tempo?"
+  },
+  "paris": {
+   "name": "Parigi",
+   "timer": "N mosse all'ultima metro",
+   "end": "L'ultima metro è partita!",
+   "endText": "È calata la notte sulla Senna. Vuoi un po' più di tempo?"
+  },
+  "bavaria": {
+   "name": "Baviera",
+   "timer": "N mosse al cucù",
+   "end": "Cucù! Tempo scaduto!",
+   "endText": "Le porte del castello si sono chiuse. Vuoi un po' più di tempo?"
+  }
+ },
+ "ja": {
+  "dracula": {
+   "name": "Dracula's Castle",
+   "timer": "Sunrise in N moves",
+   "end": "The sun is up!",
+   "endText": "Dracula had to flee to his coffin. Want a little more time?"
+  },
+  "winter": {
+   "name": "Winter Village",
+   "timer": "N moves to midnight",
+   "end": "It's midnight!",
+   "endText": "The gifts weren't ready in time. Want a little more time?"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "timer": "N moves to the last ferry",
+   "end": "The last ferry left!",
+   "endText": "Night fell over the Bosphorus. Want a little more time?"
+  },
+  "andalusia": {
+   "name": "Andalusian Palace",
+   "timer": "N moves until sunset",
+   "end": "The sun has set!",
+   "endText": "The palace fell into darkness. Want a little more time?"
+  },
+  "space": {
+   "name": "Space Station",
+   "timer": "Oxygen for N moves",
+   "end": "Out of oxygen!",
+   "endText": "The crew had to head back to the station. Want a little more time?"
+  },
+  "rome": {
+   "name": "ローマ",
+   "timer": "鐘が鳴るまであとN手",
+   "end": "鐘が鳴った！",
+   "endText": "ローマに夕暮れが来ました。もう少し時間がほしい？"
+  },
+  "kyoto": {
+   "name": "京都",
+   "timer": "桜が散るまであとN手",
+   "end": "桜が散ってしまった！",
+   "endText": "庭に夜が来ました。もう少し時間がほしい？"
+  },
+  "rio": {
+   "name": "リオのカーニバル",
+   "timer": "パレードまであとN手",
+   "end": "パレードが始まった！",
+   "endText": "カーニバルは先に行ってしまいました。もう少し時間がほしい？"
+  },
+  "paris": {
+   "name": "パリ",
+   "timer": "終電まであとN手",
+   "end": "終電が行ってしまった！",
+   "endText": "セーヌ川に夜が来ました。もう少し時間がほしい？"
+  },
+  "bavaria": {
+   "name": "バイエルン",
+   "timer": "カッコウが鳴くまであとN手",
+   "end": "カッコウ！時間切れ！",
+   "endText": "お城の門が閉まりました。もう少し時間がほしい？"
+  }
+ }
+}

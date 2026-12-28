@@ -1,0 +1,170 @@
+{
+ "en": {
+  "subtitle": "Sort Puzzle World Tour",
+  "promo": "Ten worlds and 300 levels, from Dracula's Castle to Istanbul, Rome, Kyoto and a neon space station. Sort the pieces into tubes before time runs out!",
+  "intro": "Sort the shiny pieces into tubes until every tube holds a single color! Sort Worlds is a sort puzzle across ten hand-drawn worlds, each with its own music, story and twist.",
+  "head": "TEN WORLDS, 300 LEVELS",
+  "w": {
+   "dracula": "Dracula's Castle: sort the potions before sunrise and open the locked coffin.",
+   "istanbul": "Istanbul: tulips, simits and evil-eye beads before the last ferry leaves.",
+   "andalusia": "Andalusian Palace: pomegranates, lanterns and tiles before sunset.",
+   "rome": "Rome: pizza, espresso and gelato before the evening bells ring.",
+   "paris": "Paris: croissants, macarons and berets before the last metro.",
+   "kyoto": "Kyoto: cherry blossoms, koi and daruma dolls before the petals fall.",
+   "rio": "Rio Carnival: feathers, maracas and parrots before the parade starts.",
+   "bavaria": "Bavaria: pretzels, cuckoo clocks and edelweiss before the cuckoo calls.",
+   "space": "Space Station: stow the cargo before the oxygen runs out.",
+   "winter": "Winter Village: hang the ornaments before midnight."
+  },
+  "music": "ORIGINAL MUSIC\nEvery world has its own soundtrack: organ in the castle, ney and darbuka in Istanbul, flamenco guitar in Andalusia, mandolin in Rome, accordion in Paris and Bavaria, koto in Kyoto, samba in Rio and synths in space. The music speeds up in your last moves.",
+  "end": "No accounts, no sign-up. Free with ads.",
+  "body": "HOW TO PLAY\nTap a tube, then tap the tube where the top piece should go. A piece can only go on the same color or into an empty tube. The level is done when every tube holds one color. Moves are limited, so think ahead!\n\nNEW RULES, NEW PUZZLES\n• Hidden pieces: move the top one to see what is underneath.\n• Locked tubes: complete any color to open them.\n• Orders: fill the requested colors to ship a tube and free up space.\n• Hard levels: longer solutions, more gold.\n\nHELP WHEN YOU NEED IT\nUndo, add an extra tube or get a few more moves. If you get stuck, the game notices and offers a way out. Earn gold and unlock new worlds."
+ },
+ "tr": {
+  "subtitle": "Sıralama bulmacası: dünya turu",
+  "promo": "Drakula'nın Şatosu'ndan İstanbul'a, Roma'dan Kyoto'ya ve neon bir uzay istasyonuna: 10 dünya, 300 bölüm. Süre dolmadan taşları tüplere sırala!",
+  "intro": "Parlak taşları tüplere sırala, her tüpte tek renk kalsın! Sort Worlds, elle çizilmiş on dünyada geçen bir sıralama bulmacası. Her dünyanın kendi müziği, hikâyesi ve sürprizi var.",
+  "head": "10 DÜNYA, 300 BÖLÜM",
+  "w": {
+   "dracula": "Drakula'nın Şatosu: iksirleri gün doğmadan sırala, kilitli tabutu aç.",
+   "istanbul": "İstanbul: lale, simit ve nazar boncuklarını son vapur kalkmadan yerleştir.",
+   "andalusia": "Endülüs Sarayı: nar, fener ve çinileri gün batmadan sırala.",
+   "rome": "Roma: pizza, espresso ve dondurmayı akşam çanlarından önce diz.",
+   "paris": "Paris: kruvasan, makaron ve bereleri son metrodan önce sırala.",
+   "kyoto": "Kyoto: kiraz çiçeği, koi ve darumaları çiçekler dökülmeden yerleştir.",
+   "rio": "Rio Karnavalı: tüy, marakas ve papağanları geçit başlamadan sırala.",
+   "bavaria": "Bavyera: pretzel, guguklu saat ve edelweiss çiçeklerini guguk ötmeden diz.",
+   "space": "Uzay İstasyonu: oksijen bitmeden yükü yerleştir.",
+   "winter": "Yılbaşı Köyü: süsleri gece yarısından önce as."
+  },
+  "music": "ÖZGÜN MÜZİKLER\nHer dünyanın kendi müziği var: şatoda org, İstanbul'da ney ve darbuka, Endülüs'te flamenko gitarı, Roma'da mandolin, Paris ve Bavyera'da akordeon, Kyoto'da koto, Rio'da samba, uzayda synth. Son hamlelerde müzik hızlanır.",
+  "end": "Hesap yok, kayıt yok. Ücretsiz, reklam içerir.",
+  "body": "NASIL OYNANIR\nBir tüpe, sonra en üstteki taşın gideceği tüpe dokun. Taş yalnızca aynı rengin üstüne ya da boş bir tüpe gider. Her tüpte tek renk kalınca bölüm biter. Hamleler sınırlı, önceden düşün!\n\nYENİ KURALLAR, YENİ BULMACALAR\n• Gizli taşlar: üsttekini taşı, altındaki ortaya çıksın.\n• Kilitli tüpler: herhangi bir rengi tamamla, açılsın.\n• Siparişler: istenen renkleri tamamla, tüp gönderilsin, yer açılsın.\n• Zor bölümler: daha uzun çözümler, daha çok altın.\n\nGEREKİNCE YARDIM\nHamleyi geri al, ekstra tüp ekle ya da birkaç hamle daha kazan. Takılırsan oyun bunu fark eder ve bir çıkış yolu sunar. Altın kazan, yeni dünyaların kilidini aç."
+ },
+ "es": {
+  "subtitle": "Puzle de ordenar por el mundo",
+  "promo": "Diez mundos y 300 niveles, del Castillo de Drácula al Palacio Andalusí, Roma, Kioto y una estación espacial de neón. ¡Ordena las piezas antes de que se acabe el tiempo!",
+  "intro": "¡Ordena las piezas brillantes en los tubos hasta que cada tubo tenga un solo color! Sort Worlds es un puzle de ordenar en diez mundos dibujados a mano, cada uno con su propia música, historia y sorpresa.",
+  "head": "DIEZ MUNDOS, 300 NIVELES",
+  "w": {
+   "dracula": "Castillo de Drácula: ordena las pociones antes del amanecer y abre el ataúd cerrado.",
+   "istanbul": "Estambul: tulipanes, simits y ojos turcos antes de que salga el último ferri.",
+   "andalusia": "Palacio Andalusí: granadas, faroles y azulejos antes del atardecer.",
+   "rome": "Roma: pizza, espresso y gelato antes de las campanas de la tarde.",
+   "paris": "París: cruasanes, macarons y boinas antes del último metro.",
+   "kyoto": "Kioto: flores de cerezo, carpas koi y darumas antes de que caigan los pétalos.",
+   "rio": "Carnaval de Río: plumas, maracas y loros antes del desfile.",
+   "bavaria": "Baviera: pretzels, relojes de cuco y edelweiss antes de que cante el cucú.",
+   "space": "Estación Espacial: guarda la carga antes de que se acabe el oxígeno.",
+   "winter": "Aldea de Invierno: cuelga los adornos antes de medianoche."
+  },
+  "music": "MÚSICA ORIGINAL\nCada mundo tiene su propia banda sonora: órgano en el castillo, guitarra flamenca en Andalucía, ney y darbuka en Estambul, mandolina en Roma, acordeón en París y Baviera, koto en Kioto, samba en Río y sintetizadores en el espacio. La música se acelera en tus últimos movimientos.",
+  "end": "Sin cuentas ni registros. Gratis y con anuncios.",
+  "body": "CÓMO SE JUEGA\nToca un tubo y luego el tubo donde quieres poner la pieza de arriba. Una pieza solo puede ir sobre el mismo color o a un tubo vacío. El nivel termina cuando cada tubo tiene un solo color. Los movimientos son limitados, ¡piensa antes de mover!\n\nNUEVAS REGLAS, NUEVOS PUZLES\n• Piezas ocultas: mueve la de arriba para ver la de abajo.\n• Tubos cerrados: completa cualquier color para abrirlos.\n• Pedidos: completa los colores pedidos para enviar un tubo y liberar espacio.\n• Niveles difíciles: soluciones más largas y más oro.\n\nAYUDA CUANDO LA NECESITAS\nDeshacer, añadir un tubo extra o conseguir unos movimientos más. Si te quedas atascado, el juego lo detecta y te ofrece una salida. Gana oro y desbloquea nuevos mundos."
+ },
+ "pt": {
+  "subtitle": "Quebra-cabeça pelo mundo",
+  "promo": "Dez mundos e 300 fases, do Castelo do Drácula ao Carnaval do Rio, Paris, Kyoto e uma estação espacial neon. Organize as peças antes que o tempo acabe!",
+  "intro": "Organize as peças brilhantes nos tubos até cada tubo ficar com uma cor só! Sort Worlds é um quebra-cabeça de organizar em dez mundos desenhados à mão, cada um com sua própria música, história e surpresa.",
+  "head": "DEZ MUNDOS, 300 FASES",
+  "w": {
+   "dracula": "Castelo do Drácula: organize as poções antes do sol nascer e abra o caixão trancado.",
+   "istanbul": "Istambul: tulipas, simits e olhos gregos antes da última balsa partir.",
+   "andalusia": "Palácio Andaluz: romãs, lanternas e azulejos antes do pôr do sol.",
+   "rome": "Roma: pizza, espresso e gelato antes dos sinos da tarde.",
+   "paris": "Paris: croissants, macarons e boinas antes do último metrô.",
+   "kyoto": "Kyoto: flores de cerejeira, carpas e darumas antes das pétalas caírem.",
+   "rio": "Carnaval do Rio: plumas, maracas e papagaios antes do desfile começar.",
+   "bavaria": "Baviera: pretzels, relógios cuco e edelvais antes do cuco cantar.",
+   "space": "Estação Espacial: guarde a carga antes do oxigênio acabar.",
+   "winter": "Vila de Inverno: pendure os enfeites antes da meia-noite."
+  },
+  "music": "MÚSICA ORIGINAL\nCada mundo tem sua própria trilha: órgão no castelo, samba no Rio, ney e darbuka em Istambul, violão flamenco na Andaluzia, bandolim em Roma, acordeão em Paris e na Baviera, koto em Kyoto e sintetizadores no espaço. A música acelera nas suas últimas jogadas.",
+  "end": "Sem conta, sem cadastro. Grátis e com anúncios.",
+  "body": "COMO JOGAR\nToque em um tubo e depois no tubo onde a peça de cima deve ir. A peça só pode ir sobre a mesma cor ou para um tubo vazio. A fase termina quando cada tubo tem uma cor só. As jogadas são limitadas, então pense antes!\n\nNOVAS REGRAS, NOVOS DESAFIOS\n• Peças escondidas: mova a de cima para ver a de baixo.\n• Tubos trancados: complete qualquer cor para abrir.\n• Pedidos: complete as cores pedidas para enviar um tubo e liberar espaço.\n• Fases difíceis: soluções mais longas e mais ouro.\n\nAJUDA QUANDO PRECISAR\nDesfaça, adicione um tubo extra ou ganhe mais algumas jogadas. Se você ficar sem saída, o jogo percebe e oferece uma solução. Ganhe ouro e libere novos mundos."
+ },
+ "de": {
+  "subtitle": "Sortierrätsel-Weltreise",
+  "promo": "Zehn Welten, 300 Level: von Draculas Schloss über Bayern, Rom und Kyoto bis zur Neon-Raumstation. Sortiere die Teile in die Röhren, bevor die Zeit abläuft!",
+  "intro": "Sortiere die leuchtenden Teile in die Röhren, bis jede Röhre nur noch eine Farbe hat! Sort Worlds ist ein Sortierrätsel in zehn handgezeichneten Welten, jede mit eigener Musik, Geschichte und Besonderheit.",
+  "head": "ZEHN WELTEN, 300 LEVEL",
+  "w": {
+   "dracula": "Draculas Schloss: Sortiere die Tränke vor Sonnenaufgang und öffne den verschlossenen Sarg.",
+   "istanbul": "Istanbul: Tulpen, Simit und Nazar-Amulette, bevor die letzte Fähre ablegt.",
+   "andalusia": "Andalusischer Palast: Granatäpfel, Laternen und Fliesen vor Sonnenuntergang.",
+   "rome": "Rom: Pizza, Espresso und Gelato vor dem Abendläuten.",
+   "paris": "Paris: Croissants, Macarons und Baskenmützen vor der letzten Metro.",
+   "kyoto": "Kyoto: Kirschblüten, Kois und Darumas, bevor die Blüten fallen.",
+   "rio": "Karneval in Rio: Federn, Maracas und Papageien vor der Parade.",
+   "bavaria": "Bayern: Brezen, Kuckucksuhren und Edelweiß, bevor der Kuckuck ruft.",
+   "space": "Raumstation: Verstaue die Fracht, bevor der Sauerstoff ausgeht.",
+   "winter": "Winterdorf: Häng den Schmuck vor Mitternacht auf."
+  },
+  "music": "EIGENE MUSIK\nJede Welt hat ihren eigenen Soundtrack: Orgel im Schloss, Polka mit Akkordeon und Tuba in Bayern, Ney und Darbuka in Istanbul, Flamenco-Gitarre in Andalusien, Mandoline in Rom, Musette in Paris, Koto in Kyoto, Samba in Rio und Synthesizer im All. In den letzten Zügen wird die Musik schneller.",
+  "end": "Kein Konto, keine Anmeldung. Kostenlos, enthält Werbung.",
+  "body": "SO WIRD GESPIELT\nTippe auf eine Röhre und dann auf die Röhre, in die das oberste Teil soll. Ein Teil darf nur auf die gleiche Farbe oder in eine leere Röhre. Das Level ist geschafft, wenn jede Röhre nur eine Farbe enthält. Die Züge sind begrenzt, also denk voraus!\n\nNEUE REGELN, NEUE RÄTSEL\n• Versteckte Teile: Bewege das obere, um das untere zu sehen.\n• Verschlossene Röhren: Vervollständige eine Farbe, um sie zu öffnen.\n• Bestellungen: Erfülle die gewünschten Farben, um eine Röhre zu verschicken und Platz zu schaffen.\n• Schwere Level: längere Lösungen, mehr Gold.\n\nHILFE, WENN DU SIE BRAUCHST\nZug zurücknehmen, Extra-Röhre oder ein paar Züge mehr. Wenn du feststeckst, merkt das Spiel es und bietet dir einen Ausweg. Verdiene Gold und schalte neue Welten frei."
+ },
+ "fr": {
+  "subtitle": "Puzzle de tri autour du monde",
+  "promo": "Dix mondes et 300 niveaux, du château de Dracula à Paris, Rome, Kyoto et une station spatiale néon. Trie les pièces dans les tubes avant la fin du temps !",
+  "intro": "Trie les pièces lumineuses dans les tubes jusqu'à ce que chaque tube n'ait qu'une seule couleur ! Sort Worlds est un puzzle de tri dans dix mondes dessinés à la main, chacun avec sa musique, son histoire et sa surprise.",
+  "head": "DIX MONDES, 300 NIVEAUX",
+  "w": {
+   "dracula": "Château de Dracula : trie les potions avant le lever du soleil et ouvre le cercueil verrouillé.",
+   "istanbul": "Istanbul : tulipes, simits et yeux turcs avant le départ du dernier ferry.",
+   "andalusia": "Palais Andalou : grenades, lanternes et zelliges avant le coucher du soleil.",
+   "rome": "Rome : pizza, espresso et gelato avant les cloches du soir.",
+   "paris": "Paris : croissants, macarons et bérets avant le dernier métro.",
+   "kyoto": "Kyoto : fleurs de cerisier, carpes koï et darumas avant la chute des pétales.",
+   "rio": "Carnaval de Rio : plumes, maracas et perroquets avant le défilé.",
+   "bavaria": "Bavière : bretzels, coucous et edelweiss avant que le coucou chante.",
+   "space": "Station Spatiale : range la cargaison avant de manquer d'oxygène.",
+   "winter": "Village d'Hiver : accroche les décorations avant minuit."
+  },
+  "music": "MUSIQUE ORIGINALE\nChaque monde a sa propre bande-son : orgue au château, valse musette à l'accordéon à Paris, ney et darbouka à Istanbul, guitare flamenca en Andalousie, mandoline à Rome, koto à Kyoto, samba à Rio, polka en Bavière et synthés dans l'espace. La musique accélère pendant tes derniers coups.",
+  "end": "Pas de compte, pas d'inscription. Gratuit, contient des publicités.",
+  "body": "COMMENT JOUER\nTouche un tube, puis le tube où doit aller la pièce du dessus. Une pièce ne peut aller que sur la même couleur ou dans un tube vide. Le niveau est gagné quand chaque tube n'a qu'une couleur. Les coups sont limités, alors réfléchis !\n\nNOUVELLES RÈGLES, NOUVEAUX DÉFIS\n• Pièces cachées : déplace celle du dessus pour découvrir celle du dessous.\n• Tubes verrouillés : complète une couleur pour les ouvrir.\n• Commandes : remplis les couleurs demandées pour expédier un tube et libérer de la place.\n• Niveaux difficiles : solutions plus longues, plus d'or.\n\nDE L'AIDE QUAND IL LE FAUT\nAnnuler un coup, ajouter un tube bonus ou gagner quelques coups de plus. Si tu es bloqué, le jeu le remarque et te propose une issue. Gagne de l'or et débloque de nouveaux mondes."
+ },
+ "it": {
+  "subtitle": "Ordina e viaggia per il mondo",
+  "promo": "Dieci mondi e 300 livelli, dal Castello di Dracula a Roma, Parigi, Kyoto e una stazione spaziale al neon. Ordina i pezzi nei tubi prima che scada il tempo!",
+  "intro": "Ordina i pezzi luminosi nei tubi finché ogni tubo ha un solo colore! Sort Worlds è un puzzle di ordinamento in dieci mondi disegnati a mano, ognuno con la sua musica, la sua storia e la sua sorpresa.",
+  "head": "DIECI MONDI, 300 LIVELLI",
+  "w": {
+   "dracula": "Castello di Dracula: ordina le pozioni prima dell'alba e apri la bara chiusa.",
+   "istanbul": "Istanbul: tulipani, simit e occhi turchi prima che parta l'ultimo traghetto.",
+   "andalusia": "Palazzo Andaluso: melograni, lanterne e maioliche prima del tramonto.",
+   "rome": "Roma: pizza, espresso, gelato e limoni prima delle campane della sera.",
+   "paris": "Parigi: croissant, macaron e baschi prima dell'ultima metro.",
+   "kyoto": "Kyoto: fiori di ciliegio, carpe koi e daruma prima che cadano i petali.",
+   "rio": "Carnevale di Rio: piume, maracas e pappagalli prima della sfilata.",
+   "bavaria": "Baviera: brezel, orologi a cucù e stelle alpine prima che canti il cucù.",
+   "space": "Stazione Spaziale: sistema il carico prima che finisca l'ossigeno.",
+   "winter": "Villaggio d'Inverno: appendi le decorazioni prima di mezzanotte."
+  },
+  "music": "MUSICA ORIGINALE\nOgni mondo ha la sua colonna sonora: organo nel castello, tarantella con mandolino a Roma, ney e darbuka a Istanbul, chitarra flamenca in Andalusia, fisarmonica a Parigi e in Baviera, koto a Kyoto, samba a Rio e sintetizzatori nello spazio. La musica accelera nelle ultime mosse.",
+  "end": "Nessun account, nessuna registrazione. Gratis, contiene pubblicità.",
+  "body": "COME SI GIOCA\nTocca un tubo, poi il tubo dove deve andare il pezzo in cima. Un pezzo può andare solo sullo stesso colore o in un tubo vuoto. Il livello è completo quando ogni tubo ha un solo colore. Le mosse sono limitate, quindi pensa in anticipo!\n\nNUOVE REGOLE, NUOVE SFIDE\n• Pezzi nascosti: sposta quello in cima per scoprire quello sotto.\n• Tubi chiusi: completa un colore per aprirli.\n• Ordini: completa i colori richiesti per spedire un tubo e liberare spazio.\n• Livelli difficili: soluzioni più lunghe, più oro.\n\nAIUTO QUANDO SERVE\nAnnulla una mossa, aggiungi un tubo extra o ottieni qualche mossa in più. Se resti bloccato, il gioco se ne accorge e ti offre una via d'uscita. Guadagna oro e sblocca nuovi mondi."
+ },
+ "ja": {
+  "subtitle": "世界をめぐる仕分けパズル",
+  "promo": "ドラキュラ城から京都、パリ、ローマ、ネオンの宇宙ステーションまで、10の世界と300レベル。時間切れの前にピースをチューブに仕分けよう！",
+  "intro": "光るピースをチューブに仕分けて、どのチューブも1色にそろえよう！Sort Worldsは、手描きの10の世界をめぐる仕分けパズル。世界ごとに音楽も物語も仕掛けも違います。",
+  "head": "10の世界、300レベル",
+  "w": {
+   "dracula": "ドラキュラ城：夜明け前にポーションを仕分けて、鍵のかかった棺を開けよう。",
+   "istanbul": "イスタンブール：最終フェリーが出る前に、チューリップやシミット、ナザールボンジュウを並べよう。",
+   "andalusia": "アンダルシアの宮殿：日が沈む前に、ザクロやランタン、タイルを仕分けよう。",
+   "rome": "ローマ：夕方の鐘が鳴る前に、ピザやエスプレッソ、ジェラートを仕分けよう。",
+   "paris": "パリ：終電の前に、クロワッサンやマカロン、ベレー帽を仕分けよう。",
+   "kyoto": "京都：桜が散る前に、桜の花や鯉、だるまを仕分けよう。",
+   "rio": "リオのカーニバル：パレードが始まる前に、羽根やマラカス、オウムを仕分けよう。",
+   "bavaria": "バイエルン：カッコウが鳴く前に、プレッツェルや鳩時計、エーデルワイスを仕分けよう。",
+   "space": "宇宙ステーション：酸素がなくなる前に積み荷を片づけよう。",
+   "winter": "冬の村：真夜中までに飾りをつけよう。"
+  },
+  "music": "オリジナル音楽\n城ではオルガン、京都では琴と尺八、イスタンブールではネイとダルブッカ、アンダルシアではフラメンコギター、ローマではマンドリン、パリとバイエルンではアコーディオン、リオではサンバ、宇宙ではシンセサイザー。最後の数手になると音楽がテンポアップします。",
+  "end": "アカウント登録は不要。基本無料、広告を含みます。",
+  "body": "遊び方\nチューブをタップして、一番上のピースを置きたいチューブをタップ。ピースは同じ色の上か、空のチューブにしか置けません。すべてのチューブが1色になればクリア。手数には限りがあるので、先を読んで動かそう！\n\n新しいルール、新しいパズル\n• 隠れたピース：上のピースを動かすと下のピースが見えます。\n• 鍵のかかったチューブ：どれか1色をそろえると開きます。\n• 注文：注文の色をそろえるとチューブが出荷され、スペースが空きます。\n• 難しいレベル：解くのは大変だけど、ゴールドもたっぷり。\n\n困ったときも安心\n1手戻す、チューブを追加する、手数を増やす。手詰まりになるとゲームが気づいて、抜け道を教えてくれます。ゴールドを集めて新しい世界を解放しよう。"
+ }
+}

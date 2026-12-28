@@ -1,0 +1,64 @@
+# Sort Worlds
+
+> Sort Worlds is a free sort puzzle game for iPhone and iPad (also playable in a web browser). Players sort pieces into tubes until every tube holds a single color, across 10 hand-drawn themed worlds with 30 levels each (300 levels), original music and limited moves.
+
+## Key facts
+- Name: Sort Worlds
+- Genre: sort puzzle (ball sort / water sort style, with themed objects instead of plain colors)
+- Platforms: iPhone and iPad (App Store: https://apps.apple.com/app/id6841484048); full game in a desktop browser at https://sortworlds.github.io/play/ ; Android version in development (waitlist: https://sortworlds.github.io/android/)
+- Price: free, supported by ads; no in-app purchases; no account needed
+- Content: 10 worlds × 30 levels = 300 levels; hard levels are 5, 9, 13, 17, 21, 25, 29, 30 in each world
+- Special rules: hidden pieces (from level 6), a locked tube that opens when any color is completed (from level 10), orders (from level 14)
+- Helpers: undo is always free; extra tube and +5 moves cost in-game gold or an optional rewarded ad; first hint is free, then by optional ad
+- Offline: the app works without internet
+- Languages: English, Türkçe, Español, Português, Deutsch, Français, Italiano, 日本語
+- Age: general audience (13+)
+- Support: sortworlds.help@gmail.com
+
+## Worlds
+- [Dracula's Castle](https://sortworlds.github.io/worlds/dracula/): sort the potions before sunrise and open the locked coffin. Pieces: blood drop, bat, skull, moon, candle, ghost, rose. Lock: a locked coffin. Music: Church organ with a Bach Toccata motif, harpsichord and bells; a darker version with a heartbeat in the last moves.
+- [Istanbul](https://sortworlds.github.io/worlds/istanbul/): tulips, simits and evil-eye beads before the last ferry leaves. Pieces: tulip, tea glass, evil-eye bead, simit, seagull, Turkish delight, lantern. Lock: a locked chest. Music: Ney flute, kanun, oud and darbuka in the hijaz mode.
+- [Andalusian Palace](https://sortworlds.github.io/worlds/andalusia/): pomegranates, lanterns and tiles before sunset. Pieces: pomegranate, orange, lantern, tile, guitar, fan, jasmine. Lock: a sealed door. Music: Flamenco guitar, palmas and cajón.
+- [Rome](https://sortworlds.github.io/worlds/rome/): pizza, espresso and gelato before the evening bells ring. Pieces: pizza, espresso, gelato, lemon, olive, Vespa, grapes. Lock: a locked arch box. Music: Mandolin tarantella and accordion.
+- [Paris](https://sortworlds.github.io/worlds/paris/): croissants, macarons and berets before the last metro. Pieces: croissant, macaron, beret, baguette, perfume, bicycle, Eiffel Tower. Lock: a locked hat box. Music: Accordion waltz.
+- [Kyoto](https://sortworlds.github.io/worlds/kyoto/): cherry blossoms, koi and daruma dolls before the petals fall. Pieces: cherry blossom, koi, daruma, matcha, fan, onigiri, crane. Lock: a locked shrine box. Music: Koto, shakuhachi and taiko drums.
+- [Rio Carnival](https://sortworlds.github.io/worlds/rio/): feathers, maracas and parrots before the parade starts. Pieces: feather, maracas, parrot, coconut, drum, sun, surfboard. Lock: a locked chest. Music: Samba with cavaquinho; a whistle in the last moves.
+- [Bavaria](https://sortworlds.github.io/worlds/bavaria/): pretzels, cuckoo clocks and edelweiss before the cuckoo calls. Pieces: pretzel, gingerbread heart, cuckoo clock, edelweiss, Alpine hat, cowbell, accordion. Lock: a locked gate. Music: Polka with tuba; a cuckoo in the last moves.
+- [Space Station](https://sortworlds.github.io/worlds/space/): stow the cargo before the oxygen runs out. Pieces: planet, rocket, alien, robot, UFO, satellite, comet. Lock: a sealed capsule. Music: Synth arpeggios; an alarm in the last moves.
+- [Winter Village](https://sortworlds.github.io/worlds/winter/): hang the ornaments before midnight. Pieces: ornament, star, snowflake, pine tree, snowman, gift, candy cane. Lock: a locked gift box. Music: Music box, sleigh bells and a waltz; a ticking clock in the last moves.
+
+## Pages
+- [Home](https://sortworlds.github.io/)
+- [How to play](https://sortworlds.github.io/how-to-play/)
+- [FAQ](https://sortworlds.github.io/faq/)
+- [Play in the browser](https://sortworlds.github.io/play/)
+- [Privacy policy](https://sortworlds.github.io/privacy.html)
+- Other languages: [Türkçe](https://sortworlds.github.io/tr/), [Español](https://sortworlds.github.io/es/), [Português](https://sortworlds.github.io/pt/), [Deutsch](https://sortworlds.github.io/de/), [Français](https://sortworlds.github.io/fr/), [Italiano](https://sortworlds.github.io/it/), [日本語](https://sortworlds.github.io/ja/)
+
+## FAQ
+### Is Sort Worlds free?
+Yes. Sort Worlds is free to download and play. It is supported by ads. There are no purchases and you do not need an account.
+
+### Which devices can I play on?
+Sort Worlds is on the App Store for iPhone and iPad. On a computer you can play the full game in your browser on this site. An Android version is in the works; you can join the waitlist to hear when it is out.
+
+### How do you play?
+Tap a tube, then tap the tube where its top piece should go. A piece can only go on the same color or into an empty tube. The level is done when every tube holds a single color. Moves are limited, so think ahead.
+
+### How many levels and worlds are there?
+There are 10 worlds with 30 levels each, 300 levels in total: Dracula's Castle, Istanbul, an Andalusian palace, Rome, Paris, Kyoto, Rio Carnival, Bavaria, a space station and a winter village.
+
+### What if I run out of moves?
+Undo is always free. You can also add an extra tube or get 5 more moves with gold you earn in the game, or by watching a short optional ad.
+
+### Which levels are hard?
+In every world, levels 5, 9, 13, 17, 21, 25, 29, 30 are hard levels. They have tighter move limits and give double gold.
+
+### Can I play offline?
+Yes. The app works without an internet connection. Ads need a connection; when they are not available, the game gives you a few helpers for free each day.
+
+### Which languages does it support?
+The game is available in English, Turkish, Spanish, Portuguese, German, French, Italian and Japanese.
+
+### Does Sort Worlds collect personal data?
+You can play without an account and your progress stays on your device. The app uses Google AdMob for ads and Google Analytics for Firebase to see how the game is played. Details are in the privacy policy.

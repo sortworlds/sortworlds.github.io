@@ -1,0 +1,60 @@
+[hidden]{display:none!important}
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(/play/fonts/baloo-2-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(/play/fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(/play/fonts/baloo-2-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(/play/fonts/baloo-2-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+:root{--bg:#140b22;--card:#21143a;--ink:#f6f0ff;--mut:#b8a9d0;--acc:#ffd166;--btn:#e23b5a;--line:#33235a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#3a1f63 0,var(--bg) 70%) no-repeat,var(--bg);color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP",sans-serif}
+a{color:#9fdcff}
+h1,h2,h3,.brand,.btn{font-family:"Baloo 2",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans",sans-serif}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:8px 0}
+h2{font-size:28px;line-height:1.2;margin:48px 0 14px}
+h3{font-size:20px;margin:24px 0 4px}
+main{max-width:1040px;margin:0 auto;padding:0 20px 40px}
+.top{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:22px}
+.brand img{border-radius:9px}
+.top nav{display:flex;gap:18px;font-size:15px}.top nav a{color:var(--mut);text-decoration:none}.top nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:24px 0 8px}
+.hero .icon{border-radius:26px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.tag{color:var(--acc);font:800 20px "Baloo 2",sans-serif;margin:0}
+.lead{font-size:19px;color:#e8defa;max-width:700px;margin:12px auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 10px}
+.cta.small{justify-content:flex-start}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:16px;background:var(--btn);color:#fff;text-decoration:none;
+  font-weight:800;font-size:18px;box-shadow:0 6px 0 #9e1f3a;transition:transform .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #9e1f3a}
+.btn svg{width:20px;height:20px}
+.btn.alt{background:#2c1d4b;box-shadow:0 6px 0 #170e2a;color:var(--ink)}
+.mut{color:var(--mut);font-size:14px}
+.phones{display:flex;justify-content:center;gap:18px;margin:34px 0 10px}
+.phones img{width:min(28vw,240px);height:auto;border-radius:28px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.phones img:nth-child(2){transform:translateY(-18px)}
+section{margin:12px 0}
+.worlds{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.wcard{display:block;background:var(--card);border-radius:20px;overflow:hidden;color:var(--ink);text-decoration:none;border:1px solid var(--line);transition:transform .15s}
+.wcard:hover{transform:translateY(-4px)}
+.wcard img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 42%}
+.wcard div{padding:10px 14px 14px}.wcard b{display:block;font:800 19px "Baloo 2",sans-serif}.wcard span{font-size:14px;color:var(--mut);line-height:1.4;display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 2px;color:#e8defa}
+.world{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start;margin-top:10px}
+.world .shot{width:100%;height:auto;border-radius:30px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+table{border-collapse:collapse;width:100%;margin:6px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:600;width:34%}
+.crumbs{font-size:14px;color:var(--mut);margin:6px 0}.crumbs a{color:var(--mut)}
+.end{text-align:center;background:var(--card);border-radius:24px;padding:10px 20px 24px;margin-top:48px;border:1px solid var(--line)}
+.end h2{margin-top:18px}
+ul{padding-left:22px}
+form.wait{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+form.wait input{flex:1 1 260px;max-width:360px;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:#fff;color:#21143a;font-size:17px}
+form.wait button{border:0;cursor:pointer}
+footer{max-width:1040px;margin:30px auto 0;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);display:grid;gap:8px}
+footer a{color:var(--mut)}.langs{display:flex;flex-wrap:wrap;gap:12px}.langs a[aria-current]{color:var(--ink);font-weight:700}
+@media (max-width:720px){.world{grid-template-columns:1fr}.world .shot{max-width:260px;margin:0 auto;display:block}.top nav{gap:12px;font-size:14px}
+  .phones img{width:30vw;border-radius:18px}h2{font-size:24px}.wcard img{height:170px}.worlds{grid-template-columns:repeat(2,1fr);gap:12px}}
