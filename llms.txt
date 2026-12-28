@@ -1,11 +1,11 @@
 # Sort Worlds
 
-> Sort Worlds is a free sort puzzle game for iPhone and iPad (also playable in a web browser). Players sort pieces into tubes until every tube holds a single color, across 10 hand-drawn themed worlds with 30 levels each (300 levels), original music and limited moves.
+> Sort Worlds is a free sort puzzle game for iPhone and iPad (the first 5 levels can also be played in a web browser). Players sort pieces into tubes until every tube holds a single color, across 10 hand-drawn themed worlds with 30 levels each (300 levels), original music and limited moves.
 
 ## Key facts
 - Name: Sort Worlds
 - Genre: sort puzzle (ball sort / water sort style, with themed objects instead of plain colors)
-- Platforms: iPhone and iPad (App Store: https://apps.apple.com/app/id6841484048); full game in a desktop browser at https://sortworlds.com/play/ ; Android version in development (waitlist: https://sortworlds.com/android/)
+- Platforms: iPhone and iPad (App Store: https://apps.apple.com/app/id6841484048); first 5 levels playable free in a web browser at https://sortworlds.com/play/ ; Android version in development (waitlist: https://sortworlds.com/android/)
 - Price: free, supported by ads; no in-app purchases; no account needed
 - Content: 10 worlds × 30 levels = 300 levels; hard levels are 5, 9, 13, 17, 21, 25, 29, 30 in each world
 - Special rules: hidden pieces (from level 6), a locked tube that opens when any color is completed (from level 10), orders (from level 14)
@@ -40,7 +40,7 @@
 Yes. Sort Worlds is free to download and play. It is supported by ads. There are no purchases and you do not need an account.
 
 ### Which devices can I play on?
-Sort Worlds is on the App Store for iPhone and iPad. On a computer you can play the full game in your browser on this site. An Android version is in the works; you can join the waitlist to hear when it is out.
+Sort Worlds is on the App Store for iPhone and iPad. You can also try the first 5 levels in your browser on this site. An Android version is in the works; you can join the waitlist to hear when it is out.
 
 ### How do you play?
 Tap a tube, then tap the tube where its top piece should go. A piece can only go on the same color or into an empty tube. The level is done when every tube holds a single color. Moves are limited, so think ahead.

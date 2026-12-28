@@ -2,7 +2,7 @@
 <html>
 <head>
 <title>Play Sort Worlds online: free sort puzzle in your browser</title>
-<meta name="description" content="Play Sort Worlds free in your browser: sort the pieces into tubes across Dracula's Castle, Istanbul, Rome, Kyoto, Paris and more. No download needed on desktop.">
+<meta name="description" content="Play Sort Worlds free in your browser: sort the pieces into tubes across Dracula's Castle, Istanbul, Rome, Kyoto, Paris and more. Try the first 5 levels free, then continue in the app.">
 <link rel="canonical" href="https://sortworlds.com/play/">
 <meta property="og:title" content="Play Sort Worlds online">
 <meta property="og:description" content="A free sort puzzle across ten hand-drawn worlds. Play in your browser.">
@@ -10,6 +10,7 @@
 <meta property="og:url" content="https://sortworlds.com/play/">
 <meta name="twitter:card" content="summary_large_image">
 <script>window.WEB_BUILD=true;</script>
+<style>#ver{display:none!important}</style>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
@@ -151,7 +152,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wi{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.15)}.wi svg{width:24px;height:24px}
 .wi.big{width:76px;height:76px}.wi.big svg{width:46px;height:46px}
 .cc{display:inline-block;width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,#f5b72e 45%,#b9740d);border:1px solid #8a5a00;vertical-align:-1px}
-</style>
+[hidden]{display:none!important}</style>
 </head>
 <body>
 <svg id="bgfill" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
@@ -427,7 +428,7 @@ $('addt').onclick=()=>{if(busy||held||Ads.busy||ov.classList.contains('show'))re
 $('reset').onclick=()=>{if(!busy&&!held)newLevel();};
 function noAd(btn,reason){if(reason!=='unavailable')return;const t=tx('noAd');msgEl.textContent=t;if(btn){const old=btn.innerHTML;btn.textContent=tx('noAdShort');setTimeout(()=>{if(document.body.contains(btn))btn.innerHTML=old;},2000);}}
 const PRICE={extra_tube:150,more_moves_early:100,more_moves:100,open_coffin:100};
-function tag(kind){if(kind==='undo')return '';if(kind==='hint'&&save.freeHints>0)return '<span class="ad">'+tx('free')+'</span>';const p=PRICE[kind];return '<span class="ad">'+(save.coins>=p?'<i class="cc"></i>'+p:tx('ad'))+'</span>';}
+function tag(kind){if(kind==='undo')return '';if(window.WEB_BUILD&&kind!=='hint'){const p=PRICE[kind];return '<span class="ad"><i class="cc"></i>'+p+'</span>';}if(kind==='hint'&&save.freeHints>0)return '<span class="ad">'+tx('free')+'</span>';const p=PRICE[kind];return '<span class="ad">'+(save.coins>=p?'<i class="cc"></i>'+p:tx('ad'))+'</span>';}
 function tags(){[['hintTag','hint'],['addtTag','extra_tube'],['plusTag','more_moves_early']].forEach(([id,k])=>{const e=$(id);if(e)e.outerHTML=tag(k).replace('<span class="ad">','<span class="ad" id="'+id+'">');});}
 function useBooster(kind,fn,onNone){const p=PRICE[kind],B={level_name:W.id+'_'+(lv+1),world:W.id,level:lv+1,booster:kind};if(save.coins>=p){save.coins-=p;Track.ev('booster_use',Object.assign({via:'gold'},B));Track.ev('spend_virtual_currency',{value:p,virtual_currency_name:'gold',item_name:kind});persist();$('coins').innerHTML='<span class="bmp">'+save.coins+'</span>';msgEl.textContent=tx('spent',{n:p});blip(1100,.05);tags();fn();return;}Ads.rewarded(kind,()=>{Track.ev('booster_use',Object.assign({via:'ad'},B));fn();tags();},r=>{Track.ev('rewarded_none',Object.assign({reason:r},B));if(r==='unavailable'&&freeGift()){Track.ev('booster_use',Object.assign({via:'free'},B));fn();tags();msgEl.textContent=tx('adFree');blip(1100,.05);return;}if(onNone)onNone(r);});}
 /* Reklam yüklenemezse oyuncu takılmasın: günde en fazla 3 kez yardımcı ücretsiz verilir. */
@@ -455,9 +456,9 @@ guard=setTimeout(()=>end(false),15000);const pl=v.play();if(pl&&pl.catch)pl.catc
 /* ===== Web sürümü (sortworlds sitesi): masaüstünde tam oyun, telefonda ilk 5 bölüm ===== */
 const WEB=!!window.WEB_BUILD,WEB_MOBILE=WEB&&(/iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent)));
 const WEB_ANDROID=WEB&&/Android/i.test(navigator.userAgent),WEB_FREE=5,APP_URL='https://apps.apple.com/app/id6841484048';
-function webLocked(){return WEB_MOBILE&&(W.id!=='dracula'||lv>=WEB_FREE);}
+function webLocked(){return WEB&&(W.id!=='dracula'||lv>=WEB_FREE);}
 function webCta(){Track.ev('web_cta',{android:WEB_ANDROID});const and=WEB_ANDROID;
-  card('<div class="card lb"><div style="font-size:44px">📱</div><h2 style="font-size:24px">'+tx('webMoreTitle')+'</h2><p>'+tx(and?'webMoreAndroid':'webMoreText')+'</p><a class="cb" id="webgo" style="display:block;text-decoration:none;text-align:center" href="'+(and?'/android/':APP_URL)+'" target="_top">'+tx(and?'webAndroidBtn':'webIosBtn')+'</a><button class="cb alt" id="webmap">'+tx('back')+'</button></div>');
+  const desk=!WEB_MOBILE;card('<div class="card lb">'+(desk?'<img src="/img/qr-get.png" alt="QR" width="180" height="180" style="display:block;margin:0 auto 6px;border-radius:12px">':'<div style="font-size:44px">📱</div>')+'<h2 style="font-size:24px">'+tx('webMoreTitle')+'</h2><p>'+tx(desk?'webDeskText':(and?'webMoreAndroid':'webMoreText'))+'</p><a class="cb" id="webgo" style="display:block;text-decoration:none;text-align:center" href="'+(and?'/android/':APP_URL)+'" target="_top">'+tx(and?'webAndroidBtn':'webIosBtn')+'</a><button class="cb alt" id="webmap">'+tx('back')+'</button></div>');
   $('webmap').onclick=()=>{ov.classList.remove('show');lv=Math.min(lv,WEB_FREE-1);if(W.id!=='dracula'){setWorld('dracula');}showMap();};}
 /* ===== Yerel bildirimler (notify.js) ===== */
 function ntfCtx(){return{enabled:save.ntf==='on',hasProfile:!!save.profile,eventActive:!!(window.eventActive&&window.eventActive()),world:wt('world'),eventWorld:tx('winter_world'),t:tx};}

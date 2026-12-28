@@ -114,7 +114,7 @@ LANG_LIST = {
 FAQ = {
  'en': [
   ('Is Sort Worlds free?', 'Yes. Sort Worlds is free to download and play. It is supported by ads. There are no purchases and you do not need an account.'),
-  ('Which devices can I play on?', 'Sort Worlds is on the App Store for iPhone and iPad. On a computer you can play the full game in your browser on this site. An Android version is in the works; you can join the waitlist to hear when it is out.'),
+  ('Which devices can I play on?', 'Sort Worlds is on the App Store for iPhone and iPad. You can also try the first 5 levels in your browser on this site. An Android version is in the works; you can join the waitlist to hear when it is out.'),
   ('How do you play?', 'Tap a tube, then tap the tube where its top piece should go. A piece can only go on the same color or into an empty tube. The level is done when every tube holds a single color. Moves are limited, so think ahead.'),
   ('How many levels and worlds are there?', 'There are 10 worlds with 30 levels each, 300 levels in total: Dracula\'s Castle, Istanbul, an Andalusian palace, Rome, Paris, Kyoto, Rio Carnival, Bavaria, a space station and a winter village.'),
   ('What if I run out of moves?', 'Undo is always free. You can also add an extra tube or get 5 more moves with gold you earn in the game, or by watching a short optional ad.'),
@@ -125,7 +125,7 @@ FAQ = {
  ],
  'tr': [
   ('Sort Worlds ücretsiz mi?', 'Evet. Sort Worlds\'ü indirmek ve oynamak ücretsiz, oyun reklamlarla destekleniyor. Satın alma yok, hesap açman da gerekmiyor.'),
-  ('Hangi cihazlarda oynanır?', 'Sort Worlds, iPhone ve iPad için App Store\'da. Bilgisayarda oyunun tamamını bu sitede tarayıcıdan oynayabilirsin. Android sürümü hazırlanıyor; çıktığında haber almak için bekleme listesine katılabilirsin.'),
+  ('Hangi cihazlarda oynanır?', 'Sort Worlds, iPhone ve iPad için App Store\'da. İlk 5 bölümü bu sitede tarayıcıdan da deneyebilirsin. Android sürümü hazırlanıyor; çıktığında haber almak için bekleme listesine katılabilirsin.'),
   ('Nasıl oynanır?', 'Bir tüpe, sonra en üstteki taşın gideceği tüpe dokun. Taş yalnızca aynı rengin üstüne ya da boş tüpe gider. Her tüpte tek renk kalınca bölüm biter. Hamleler sınırlı, önceden düşün.'),
   ('Kaç bölüm ve dünya var?', 'Her biri 30 bölümlük 10 dünya, toplam 300 bölüm var: Drakula\'nın Şatosu, İstanbul, Endülüs Sarayı, Roma, Paris, Kyoto, Rio Karnavalı, Bavyera, Uzay İstasyonu ve Yılbaşı Köyü.'),
   ('Hamlelerim biterse ne olur?', 'Geri alma her zaman bedava. Oyunda kazandığın altınla ya da isteğe bağlı kısa bir reklam izleyerek ekstra tüp ekleyebilir veya 5 hamle daha alabilirsin.'),
@@ -136,7 +136,7 @@ FAQ = {
  ],
  'es': [
   ('¿Sort Worlds es gratis?', 'Sí. Sort Worlds se descarga y se juega gratis. Se financia con anuncios. No hay compras y no necesitas una cuenta.'),
-  ('¿En qué dispositivos puedo jugar?', 'Sort Worlds está en el App Store para iPhone y iPad. En el ordenador puedes jugar el juego completo en el navegador, en esta web. La versión para Android está en camino; únete a la lista de espera para enterarte.'),
+  ('¿En qué dispositivos puedo jugar?', 'Sort Worlds está en el App Store para iPhone y iPad. También puedes probar los 5 primeros niveles en el navegador, en esta web. La versión para Android está en camino; únete a la lista de espera para enterarte.'),
   ('¿Cómo se juega?', 'Toca un tubo y luego el tubo al que debe ir la pieza de arriba. Una pieza solo puede ir sobre el mismo color o a un tubo vacío. El nivel termina cuando cada tubo tiene un solo color. Los movimientos son limitados.'),
   ('¿Cuántos niveles y mundos hay?', 'Hay 10 mundos con 30 niveles cada uno, 300 en total: el Castillo de Drácula, Estambul, un palacio andaluz, Roma, París, Kioto, el Carnaval de Río, Baviera, una estación espacial y un pueblo de invierno.'),
   ('¿Qué pasa si me quedo sin movimientos?', 'Deshacer siempre es gratis. También puedes añadir un tubo extra o conseguir 5 movimientos más con el oro que ganas jugando o viendo un anuncio corto opcional.'),
@@ -147,7 +147,7 @@ FAQ = {
  ],
  'pt': [
   ('Sort Worlds é grátis?', 'Sim. Sort Worlds é grátis para baixar e jogar. O jogo é mantido por anúncios. Não há compras e você não precisa de conta.'),
-  ('Em quais aparelhos posso jogar?', 'Sort Worlds está na App Store para iPhone e iPad. No computador você pode jogar o jogo completo no navegador, neste site. A versão para Android está a caminho; entre na lista de espera para saber quando sair.'),
+  ('Em quais aparelhos posso jogar?', 'Sort Worlds está na App Store para iPhone e iPad. Você também pode experimentar as 5 primeiras fases no navegador, neste site. A versão para Android está a caminho; entre na lista de espera para saber quando sair.'),
   ('Como se joga?', 'Toque em um tubo e depois no tubo para onde a peça de cima deve ir. Uma peça só pode ir sobre a mesma cor ou para um tubo vazio. A fase termina quando cada tubo tem uma só cor. Os movimentos são limitados.'),
   ('Quantas fases e mundos existem?', 'São 10 mundos com 30 fases cada, 300 no total: o Castelo do Drácula, Istambul, um palácio andaluz, Roma, Paris, Kyoto, o Carnaval do Rio, a Baviera, uma estação espacial e uma vila de inverno.'),
   ('E se os movimentos acabarem?', 'Desfazer é sempre grátis. Você também pode adicionar um tubo extra ou ganhar mais 5 movimentos com o ouro do jogo ou assistindo a um anúncio curto opcional.'),
@@ -158,7 +158,7 @@ FAQ = {
  ],
  'de': [
   ('Ist Sort Worlds kostenlos?', 'Ja. Sort Worlds ist kostenlos zum Laden und Spielen und wird durch Werbung finanziert. Es gibt keine Käufe und du brauchst kein Konto.'),
-  ('Auf welchen Geräten kann ich spielen?', 'Sort Worlds gibt es im App Store für iPhone und iPad. Am Computer kannst du das ganze Spiel auf dieser Seite im Browser spielen. Eine Android-Version ist in Arbeit; trag dich in die Warteliste ein, um Bescheid zu bekommen.'),
+  ('Auf welchen Geräten kann ich spielen?', 'Sort Worlds gibt es im App Store für iPhone und iPad. Die ersten 5 Level kannst du auch hier im Browser ausprobieren. Eine Android-Version ist in Arbeit; trag dich in die Warteliste ein, um Bescheid zu bekommen.'),
   ('Wie wird gespielt?', 'Tippe auf eine Röhre und dann auf die Röhre, in die das oberste Teil soll. Ein Teil darf nur auf die gleiche Farbe oder in eine leere Röhre. Das Level ist geschafft, wenn jede Röhre nur eine Farbe enthält. Die Züge sind begrenzt.'),
   ('Wie viele Level und Welten gibt es?', 'Es gibt 10 Welten mit je 30 Leveln, insgesamt 300: Draculas Schloss, Istanbul, ein andalusischer Palast, Rom, Paris, Kyoto, der Karneval in Rio, Bayern, eine Raumstation und ein Winterdorf.'),
   ('Was, wenn mir die Züge ausgehen?', 'Rückgängig ist immer kostenlos. Außerdem kannst du mit Gold aus dem Spiel oder mit einem kurzen freiwilligen Werbevideo eine Extraröhre oder 5 weitere Züge bekommen.'),
@@ -169,7 +169,7 @@ FAQ = {
  ],
  'fr': [
   ('Sort Worlds est-il gratuit ?', "Oui. Sort Worlds se télécharge et se joue gratuitement. Le jeu est financé par la publicité. Il n'y a aucun achat et tu n'as pas besoin de compte."),
-  ('Sur quels appareils jouer ?', "Sort Worlds est sur l'App Store pour iPhone et iPad. Sur ordinateur, tu peux jouer au jeu complet dans ton navigateur, sur ce site. Une version Android est en préparation ; inscris-toi sur la liste d'attente pour être prévenu."),
+  ('Sur quels appareils jouer ?', "Sort Worlds est sur l'App Store pour iPhone et iPad. Tu peux aussi essayer les 5 premiers niveaux dans ton navigateur, sur ce site. Une version Android est en préparation ; inscris-toi sur la liste d'attente pour être prévenu."),
   ('Comment jouer ?', "Touche un tube, puis le tube où doit aller la pièce du dessus. Une pièce ne peut aller que sur la même couleur ou dans un tube vide. Le niveau est terminé quand chaque tube ne contient qu'une couleur. Les coups sont limités."),
   ('Combien de niveaux et de mondes ?', 'Il y a 10 mondes de 30 niveaux, soit 300 niveaux : le château de Dracula, Istanbul, un palais andalou, Rome, Paris, Kyoto, le carnaval de Rio, la Bavière, une station spatiale et un village d\'hiver.'),
   ('Et si je n\'ai plus de coups ?', "Annuler est toujours gratuit. Tu peux aussi ajouter un tube en plus ou obtenir 5 coups de plus avec l'or gagné dans le jeu ou en regardant une courte publicité facultative."),
@@ -180,7 +180,7 @@ FAQ = {
  ],
  'it': [
   ('Sort Worlds è gratis?', 'Sì. Sort Worlds si scarica e si gioca gratis. È sostenuto dalla pubblicità. Non ci sono acquisti e non serve un account.'),
-  ('Su quali dispositivi posso giocare?', 'Sort Worlds è su App Store per iPhone e iPad. Dal computer puoi giocare il gioco completo nel browser, su questo sito. La versione Android è in arrivo; iscriviti alla lista d\'attesa per saperlo.'),
+  ('Su quali dispositivi posso giocare?', 'Sort Worlds è su App Store per iPhone e iPad. Puoi anche provare i primi 5 livelli nel browser, su questo sito. La versione Android è in arrivo; iscriviti alla lista d\'attesa per saperlo.'),
   ('Come si gioca?', 'Tocca una provetta e poi la provetta dove deve andare il pezzo in cima. Un pezzo può andare solo sullo stesso colore o in una provetta vuota. Il livello è finito quando ogni provetta ha un solo colore. Le mosse sono limitate.'),
   ('Quanti livelli e mondi ci sono?', 'Ci sono 10 mondi da 30 livelli, 300 in tutto: il castello di Dracula, Istanbul, un palazzo andaluso, Roma, Parigi, Kyoto, il Carnevale di Rio, la Baviera, una stazione spaziale e un villaggio invernale.'),
   ('E se finisco le mosse?', 'Annullare è sempre gratis. Puoi anche aggiungere una provetta extra o avere 5 mosse in più con l\'oro guadagnato nel gioco o guardando un breve annuncio facoltativo.'),
@@ -191,7 +191,7 @@ FAQ = {
  ],
  'ja': [
   ('Sort Worldsは無料？', 'はい。Sort Worldsは無料でダウンロードして遊べます。広告で運営しています。課金はなく、アカウントも不要です。'),
-  ('どの端末で遊べる？', 'iPhoneとiPad向けにApp Storeで配信中です。パソコンではこのサイトでブラウザからゲームをすべて遊べます。Android版は準備中で、ウェイトリストに登録すると配信時にお知らせします。'),
+  ('どの端末で遊べる？', 'iPhoneとiPad向けにApp Storeで配信中です。最初の5ステージはこのサイトのブラウザでも遊べます。Android版は準備中で、ウェイトリストに登録すると配信時にお知らせします。'),
   ('遊び方は？', 'チューブをタップし、次に一番上のピースを移したいチューブをタップします。ピースは同じ色の上か空のチューブにしか置けません。すべてのチューブが1色になったらクリア。手数には限りがあります。'),
   ('ステージとワールドはいくつ？', '30ステージのワールドが10個、全300ステージ。ドラキュラ城、イスタンブール、アンダルシアの宮殿、ローマ、パリ、京都、リオのカーニバル、バイエルン、宇宙ステーション、冬の村があります。'),
   ('手数が足りなくなったら？', '「戻す」はいつでも無料。ゲーム内で集めたゴールド、または任意の短い広告で、チューブの追加や5手追加もできます。'),

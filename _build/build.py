@@ -79,7 +79,7 @@ def cta(lang, small=False):
     cls = 'cta small' if small else 'cta'
     return f'''<div class="{cls}" data-cta>
 <a class="btn ios" href="{APP}" data-k="ios"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.3zM13.9 5.4c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>{e(u['appstore'])}</a>
-<a class="btn play" href="/play/?lang={lang}" data-k="play"><span data-desk>{e(u['play'])}</span><span data-mob hidden>{e(u['play5'])}</span></a>
+<a class="btn play" href="/play/?lang={lang}" data-k="play">{e(u['play5'])}</a>
 <a class="btn and" href="/android/?lang={lang}" data-k="and">{e(u['android'])}</a>
 </div>'''
 
@@ -272,12 +272,12 @@ def llms():
     faq = '\n'.join(f'### {q}\n{a}\n' for q, a in FAQ['en'])
     txt = f'''# Sort Worlds
 
-> Sort Worlds is a free sort puzzle game for iPhone and iPad (also playable in a web browser). Players sort pieces into tubes until every tube holds a single color, across 10 hand-drawn themed worlds with 30 levels each (300 levels), original music and limited moves.
+> Sort Worlds is a free sort puzzle game for iPhone and iPad (the first 5 levels can also be played in a web browser). Players sort pieces into tubes until every tube holds a single color, across 10 hand-drawn themed worlds with 30 levels each (300 levels), original music and limited moves.
 
 ## Key facts
 - Name: Sort Worlds
 - Genre: sort puzzle (ball sort / water sort style, with themed objects instead of plain colors)
-- Platforms: iPhone and iPad (App Store: {APP}); full game in a desktop browser at {SITE}/play/ ; Android version in development (waitlist: {SITE}/android/)
+- Platforms: iPhone and iPad (App Store: {APP}); first 5 levels playable free in a web browser at {SITE}/play/ ; Android version in development (waitlist: {SITE}/android/)
 - Price: free, supported by ads; no in-app purchases; no account needed
 - Content: 10 worlds × 30 levels = 300 levels; hard levels are {HARD} in each world
 - Special rules: hidden pieces (from level 6), a locked tube that opens when any color is completed (from level 10), orders (from level 14)
