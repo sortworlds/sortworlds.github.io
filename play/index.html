@@ -3,11 +3,11 @@
 <head>
 <title>Play Sort Worlds online: free sort puzzle in your browser</title>
 <meta name="description" content="Play Sort Worlds free in your browser: sort the pieces into tubes across Dracula's Castle, Istanbul, Rome, Kyoto, Paris and more. No download needed on desktop.">
-<link rel="canonical" href="https://sortworlds.github.io/play/">
+<link rel="canonical" href="https://sortworlds.com/play/">
 <meta property="og:title" content="Play Sort Worlds online">
 <meta property="og:description" content="A free sort puzzle across ten hand-drawn worlds. Play in your browser.">
-<meta property="og:image" content="https://sortworlds.github.io/img/og/home.jpg">
-<meta property="og:url" content="https://sortworlds.github.io/play/">
+<meta property="og:image" content="https://sortworlds.com/img/og/home.jpg">
+<meta property="og:url" content="https://sortworlds.com/play/">
 <meta name="twitter:card" content="summary_large_image">
 <script>window.WEB_BUILD=true;</script>
 
@@ -544,7 +544,7 @@ function lbInvite(after){if(!ONLINE||save.profile)return false;const wins=(save.
   if(wins<5||iv.n>=3||(iv.n&&wins-iv.at<12)||pts<=0)return false;save.inv={n:iv.n+1,at:wins};persist();Track.ev('lb_invite',{n:save.inv.n});
   card('<div class="card lb"><div style="font-size:44px">🏆</div><h2 style="font-size:24px">'+tx('invTitle')+'</h2><p>'+esc(tx('invText',{n:fmt(pts)}))+'</p><button class="cb" id="lbiy">'+tx('join')+'</button><button class="cb alt" id="lbin">'+tx('later')+'</button></div>');
   $('lbiy').onclick=()=>{Track.ev('lb_invite_yes',{});lbJoin(after);};$('lbin').onclick=()=>{ov.classList.remove('show');after();};return true;}
-function lbJoin(after){if(typeof after!=='function')after=null;card('<div class="card lb"><h2 style="font-size:24px">'+tx('joinTitle')+'</h2><input class="lbin" id="lbname" maxlength="16" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+tx('namePh')+'"><div class="lberr" id="lberr"></div><div class="lbnote">'+tx('joinNote')+' <a href="https://sortworlds.github.io/'+(window.LANG==='tr'?'tr/gizlilik.html':'privacy.html')+'" target="_blank" style="color:#7b3fd1">'+tx('privacyLink')+'</a></div><button class="cb" id="lbgo">'+tx('joinBtn')+'</button><button class="cb alt" id="lbx">'+tx('back')+'</button></div>');
+function lbJoin(after){if(typeof after!=='function')after=null;card('<div class="card lb"><h2 style="font-size:24px">'+tx('joinTitle')+'</h2><input class="lbin" id="lbname" maxlength="16" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+tx('namePh')+'"><div class="lberr" id="lberr"></div><div class="lbnote">'+tx('joinNote')+' <a href="https://sortworlds.com/'+(window.LANG==='tr'?'tr/gizlilik.html':'privacy.html')+'" target="_blank" style="color:#7b3fd1">'+tx('privacyLink')+'</a></div><button class="cb" id="lbgo">'+tx('joinBtn')+'</button><button class="cb alt" id="lbx">'+tx('back')+'</button></div>');
   $('lbx').onclick=after?()=>{ov.classList.remove('show');after();}:showLeaderboard;const inp=$('lbname'),er=$('lberr'),go=$('lbgo');setTimeout(()=>inp.focus(),300);
   inp.onkeydown=e=>{if(e.key==='Enter')go.click();};inp.oninput=()=>er.textContent='';
   go.onclick=async()=>{const name=inp.value.trim(),bad=Online.checkName(name);if(bad){er.textContent=tx(bad);return;}

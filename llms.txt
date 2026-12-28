@@ -5,7 +5,7 @@
 ## Key facts
 - Name: Sort Worlds
 - Genre: sort puzzle (ball sort / water sort style, with themed objects instead of plain colors)
-- Platforms: iPhone and iPad (App Store: https://apps.apple.com/app/id6841484048); full game in a desktop browser at https://sortworlds.github.io/play/ ; Android version in development (waitlist: https://sortworlds.github.io/android/)
+- Platforms: iPhone and iPad (App Store: https://apps.apple.com/app/id6841484048); full game in a desktop browser at https://sortworlds.com/play/ ; Android version in development (waitlist: https://sortworlds.com/android/)
 - Price: free, supported by ads; no in-app purchases; no account needed
 - Content: 10 worlds × 30 levels = 300 levels; hard levels are 5, 9, 13, 17, 21, 25, 29, 30 in each world
 - Special rules: hidden pieces (from level 6), a locked tube that opens when any color is completed (from level 10), orders (from level 14)
@@ -16,24 +16,24 @@
 - Support: sortworlds.help@gmail.com
 
 ## Worlds
-- [Dracula's Castle](https://sortworlds.github.io/worlds/dracula/): sort the potions before sunrise and open the locked coffin. Pieces: blood drop, bat, skull, moon, candle, ghost, rose. Lock: a locked coffin. Music: Church organ with a Bach Toccata motif, harpsichord and bells; a darker version with a heartbeat in the last moves.
-- [Istanbul](https://sortworlds.github.io/worlds/istanbul/): tulips, simits and evil-eye beads before the last ferry leaves. Pieces: tulip, tea glass, evil-eye bead, simit, seagull, Turkish delight, lantern. Lock: a locked chest. Music: Ney flute, kanun, oud and darbuka in the hijaz mode.
-- [Andalusian Palace](https://sortworlds.github.io/worlds/andalusia/): pomegranates, lanterns and tiles before sunset. Pieces: pomegranate, orange, lantern, tile, guitar, fan, jasmine. Lock: a sealed door. Music: Flamenco guitar, palmas and cajón.
-- [Rome](https://sortworlds.github.io/worlds/rome/): pizza, espresso and gelato before the evening bells ring. Pieces: pizza, espresso, gelato, lemon, olive, Vespa, grapes. Lock: a locked arch box. Music: Mandolin tarantella and accordion.
-- [Paris](https://sortworlds.github.io/worlds/paris/): croissants, macarons and berets before the last metro. Pieces: croissant, macaron, beret, baguette, perfume, bicycle, Eiffel Tower. Lock: a locked hat box. Music: Accordion waltz.
-- [Kyoto](https://sortworlds.github.io/worlds/kyoto/): cherry blossoms, koi and daruma dolls before the petals fall. Pieces: cherry blossom, koi, daruma, matcha, fan, onigiri, crane. Lock: a locked shrine box. Music: Koto, shakuhachi and taiko drums.
-- [Rio Carnival](https://sortworlds.github.io/worlds/rio/): feathers, maracas and parrots before the parade starts. Pieces: feather, maracas, parrot, coconut, drum, sun, surfboard. Lock: a locked chest. Music: Samba with cavaquinho; a whistle in the last moves.
-- [Bavaria](https://sortworlds.github.io/worlds/bavaria/): pretzels, cuckoo clocks and edelweiss before the cuckoo calls. Pieces: pretzel, gingerbread heart, cuckoo clock, edelweiss, Alpine hat, cowbell, accordion. Lock: a locked gate. Music: Polka with tuba; a cuckoo in the last moves.
-- [Space Station](https://sortworlds.github.io/worlds/space/): stow the cargo before the oxygen runs out. Pieces: planet, rocket, alien, robot, UFO, satellite, comet. Lock: a sealed capsule. Music: Synth arpeggios; an alarm in the last moves.
-- [Winter Village](https://sortworlds.github.io/worlds/winter/): hang the ornaments before midnight. Pieces: ornament, star, snowflake, pine tree, snowman, gift, candy cane. Lock: a locked gift box. Music: Music box, sleigh bells and a waltz; a ticking clock in the last moves.
+- [Dracula's Castle](https://sortworlds.com/worlds/dracula/): sort the potions before sunrise and open the locked coffin. Pieces: blood drop, bat, skull, moon, candle, ghost, rose. Lock: a locked coffin. Music: Church organ with a Bach Toccata motif, harpsichord and bells; a darker version with a heartbeat in the last moves.
+- [Istanbul](https://sortworlds.com/worlds/istanbul/): tulips, simits and evil-eye beads before the last ferry leaves. Pieces: tulip, tea glass, evil-eye bead, simit, seagull, Turkish delight, lantern. Lock: a locked chest. Music: Ney flute, kanun, oud and darbuka in the hijaz mode.
+- [Andalusian Palace](https://sortworlds.com/worlds/andalusia/): pomegranates, lanterns and tiles before sunset. Pieces: pomegranate, orange, lantern, tile, guitar, fan, jasmine. Lock: a sealed door. Music: Flamenco guitar, palmas and cajón.
+- [Rome](https://sortworlds.com/worlds/rome/): pizza, espresso and gelato before the evening bells ring. Pieces: pizza, espresso, gelato, lemon, olive, Vespa, grapes. Lock: a locked arch box. Music: Mandolin tarantella and accordion.
+- [Paris](https://sortworlds.com/worlds/paris/): croissants, macarons and berets before the last metro. Pieces: croissant, macaron, beret, baguette, perfume, bicycle, Eiffel Tower. Lock: a locked hat box. Music: Accordion waltz.
+- [Kyoto](https://sortworlds.com/worlds/kyoto/): cherry blossoms, koi and daruma dolls before the petals fall. Pieces: cherry blossom, koi, daruma, matcha, fan, onigiri, crane. Lock: a locked shrine box. Music: Koto, shakuhachi and taiko drums.
+- [Rio Carnival](https://sortworlds.com/worlds/rio/): feathers, maracas and parrots before the parade starts. Pieces: feather, maracas, parrot, coconut, drum, sun, surfboard. Lock: a locked chest. Music: Samba with cavaquinho; a whistle in the last moves.
+- [Bavaria](https://sortworlds.com/worlds/bavaria/): pretzels, cuckoo clocks and edelweiss before the cuckoo calls. Pieces: pretzel, gingerbread heart, cuckoo clock, edelweiss, Alpine hat, cowbell, accordion. Lock: a locked gate. Music: Polka with tuba; a cuckoo in the last moves.
+- [Space Station](https://sortworlds.com/worlds/space/): stow the cargo before the oxygen runs out. Pieces: planet, rocket, alien, robot, UFO, satellite, comet. Lock: a sealed capsule. Music: Synth arpeggios; an alarm in the last moves.
+- [Winter Village](https://sortworlds.com/worlds/winter/): hang the ornaments before midnight. Pieces: ornament, star, snowflake, pine tree, snowman, gift, candy cane. Lock: a locked gift box. Music: Music box, sleigh bells and a waltz; a ticking clock in the last moves.
 
 ## Pages
-- [Home](https://sortworlds.github.io/)
-- [How to play](https://sortworlds.github.io/how-to-play/)
-- [FAQ](https://sortworlds.github.io/faq/)
-- [Play in the browser](https://sortworlds.github.io/play/)
-- [Privacy policy](https://sortworlds.github.io/privacy.html)
-- Other languages: [Türkçe](https://sortworlds.github.io/tr/), [Español](https://sortworlds.github.io/es/), [Português](https://sortworlds.github.io/pt/), [Deutsch](https://sortworlds.github.io/de/), [Français](https://sortworlds.github.io/fr/), [Italiano](https://sortworlds.github.io/it/), [日本語](https://sortworlds.github.io/ja/)
+- [Home](https://sortworlds.com/)
+- [How to play](https://sortworlds.com/how-to-play/)
+- [FAQ](https://sortworlds.com/faq/)
+- [Play in the browser](https://sortworlds.com/play/)
+- [Privacy policy](https://sortworlds.com/privacy.html)
+- Other languages: [Türkçe](https://sortworlds.com/tr/), [Español](https://sortworlds.com/es/), [Português](https://sortworlds.com/pt/), [Deutsch](https://sortworlds.com/de/), [Français](https://sortworlds.com/fr/), [Italiano](https://sortworlds.com/it/), [日本語](https://sortworlds.com/ja/)
 
 ## FAQ
 ### Is Sort Worlds free?

@@ -20,7 +20,7 @@ from content import DETAIL, FAQ, HARD, HREFLANG, LANG_NAME, LANGS, LOCAL, ORDER,
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SITE = os.environ.get('SITE_URL', 'https://sortworlds.github.io').rstrip('/')
+SITE = os.environ.get('SITE_URL', 'https://sortworlds.com').rstrip('/')
 APP = 'https://apps.apple.com/app/id6841484048'
 APP_ID = '6841484048'
 EMAIL = 'sortworlds.help@gmail.com'
